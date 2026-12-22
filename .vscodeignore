@@ -1,0 +1,21 @@
+# Development sources and tooling (the generated themes/ are what ship)
+src/**
+scripts/**
+test/**
+docs/**
+.github/**
+.vscode/**
+.vscode-test/**
+node_modules/**
+dist/**
+
+# Repository-only assets (README images are served from the repository)
+assets/screenshots/**
+assets/icon.svg
+
+# Misc
+*.vsix
+.gitignore
+.editorconfig
+package-lock.json
+**/.DS_Store

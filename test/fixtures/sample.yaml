@@ -1,0 +1,22 @@
+# YAML fixture
+name: CI
+on:
+  push:
+    branches: [main, "feature/**"]
+defaults: &defaults
+  timeout-minutes: 10
+  retries: 3
+  enabled: true
+jobs:
+  build:
+    <<: *defaults
+    runs-on: ubuntu-latest
+    env:
+      NODE_VERSION: 20.x
+      EMPTY: null
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          npm ci
+          npm run build

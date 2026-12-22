@@ -1,0 +1,23 @@
+@import url("fonts.css");
+
+:root {
+  --cacao: #594036;
+  --cream: #f4efeb;
+  --radius: 0.5rem;
+}
+
+/* Layout */
+body.page > main,
+#top .nav-link:hover::after,
+input[type="search"]:focus-visible {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  color: var(--cacao);
+  background: linear-gradient(180deg, var(--cream) 0%, rgb(229 218 210 / 80%) 100%);
+  border-radius: calc(var(--radius) * 2);
+  transition: color 150ms ease-in-out !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --cream: #191514; }
+}
