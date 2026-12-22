@@ -1,0 +1,11 @@
+{
+  "name": "cacao-cream-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "roast": {
+    "temperature": 135.5,
+    "origins": ["Ecuador", "Ghana", null],
+    "profile": { "level": "dark", "notes": "Cocoa \u0026 cream" }
+  },
+  "invalid": tru
+}

@@ -1,0 +1,10 @@
+// JSONC fixture: comments and trailing commas are allowed here.
+{
+  /* Editor */
+  "editor.fontSize": 14,
+  "editor.bracketPairColorization.enabled": true,
+  "workbench.colorTheme": "Cacao Cream Dark",
+  "files.exclude": {
+    "**/.git": true, // keep hidden
+  },
+}

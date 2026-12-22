@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cacao Cream &mdash; Fixture</title>
+  <link rel="stylesheet" href="sample.css">
+  <style>
+    body { margin: 0; }
+  </style>
+</head>
+<body class="page" id="top">
+  <!-- Navigation -->
+  <nav aria-label="Main">
+    <a href="#menu" class="nav-link is-active">Menu</a>
+  </nav>
+  <main>
+    <h1 data-tone="cacao">Rich tones. Clear code.</h1>
+    <img src="hero.png" alt="Hero" width="640" height="320">
+    <button type="button" disabled onclick="alert('hi')">Order</button>
+  </main>
+  <script type="module">
+    const total = [1, 2, 3].reduce((a, b) => a + b, 0);
+    document.querySelector('#top').dataset.total = String(total);
+  </script>
+</body>
+</html>

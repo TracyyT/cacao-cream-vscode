@@ -1,0 +1,11 @@
+diff --git a/roast.py b/roast.py
+index 3b18e51..a9c4f2d 100644
+--- a/roast.py
++++ b/roast.py
+@@ -1,5 +1,6 @@
+ import asyncio
+-MAX_TEMP = 135
++MAX_TEMP = 140.5
++MIN_TEMP = 110
+ def roast(batch):
+     return batch
