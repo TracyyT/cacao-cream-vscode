@@ -2,7 +2,7 @@
   "name": "cacao-cream",
   "displayName": "Cacao Cream",
   "description": "A refined cacao-inspired theme for Visual Studio Code, pairing rich chocolate tones and creamy surfaces with crisp, expressive syntax highlighting. Available in coordinated light and dark editions.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "TracyyT",
   "license": "MIT",
   "icon": "assets/icon.png",

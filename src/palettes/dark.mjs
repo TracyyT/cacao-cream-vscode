@@ -44,7 +44,7 @@ export default {
     widget: '#43342E',
     input: '#7A665C',
     focus: '#C9957C',
-    sidebar: '#2B1D19',
+    sidebar: '#46342E', // visible edge between floating cards and the window
   },
 
   accentAlt: {
@@ -103,6 +103,15 @@ export default {
     indentGuide: '#F6E9DD2E',
     quickFocusBg: '#4E372F',
     quickFocusFg: '#FFF8F2',
+  },
+
+  // Secondary side bar (Chat): deeper title band and warm translucent bubbles.
+  chat: {
+    titleBg: '#2E1F1B',
+    requestBubble: '#E5B49C1F',
+    requestBubbleHover: '#E5B49C2E',
+    requestBackground: '#F6E9DD08',
+    requestBorder: '#F6E9DD1A',
   },
 
   symbol: {
