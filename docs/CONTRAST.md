@@ -346,8 +346,8 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Editor text | `#F4ECE5` | `#191514` | 15.51 | text | pass (AAA) |
-| Editor text on current line | `#F4ECE5` | `#221C1A` | 14.39 | text | pass (AAA) |
+| Editor text | `#D6CDC4` | `#191514` | 11.56 | text | pass (AAA) |
+| Editor text on current line | `#D6CDC4` | `#221C1A` | 10.72 | text | pass (AAA) |
 | Active line number | `#E5D5C9` | `#191514` | 12.68 | text | pass (AAA) |
 | Line numbers | `#76675F` | `#191514` | 3.34 | secondary | pass |
 | Cursor | `#E5B49C` | `#191514` | 9.79 | ui | pass (AAA) |
@@ -358,9 +358,9 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 | Breadcrumbs | `#B8A99F` | `#191514` | 7.95 | text | pass (AAA) |
 | Active indent guide | `#5A4840` | `#191514` | 2.10 | info | info |
 | Bracket match border | `#C9957C` | `#191514` | 6.97 | ui | pass |
-| Bracket pair color 1 | `#E5B49C` | `#191514` | 9.79 | text | pass (AAA) |
-| Bracket pair color 2 | `#CDB0F5` | `#191514` | 9.60 | text | pass (AAA) |
-| Bracket pair color 3 | `#8DC9FA` | `#191514` | 10.24 | text | pass (AAA) |
+| Bracket pair color 1 | `#C79E8B` | `#191514` | 7.50 | text | pass (AAA) |
+| Bracket pair color 2 | `#BBA1E0` | `#191514` | 8.02 | text | pass (AAA) |
+| Bracket pair color 3 | `#7EB2DC` | `#191514` | 8.02 | text | pass (AAA) |
 | Error squiggle | `#FF7B72` | `#191514` | 7.19 | ui | pass (AAA) |
 | Warning squiggle | `#F2B866` | `#191514` | 10.20 | ui | pass (AAA) |
 | Info squiggle | `#8DC9FA` | `#191514` | 10.24 | ui | pass (AAA) |
@@ -377,137 +377,137 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Variables / plain text | `#F4ECE5` | `#191514` | 15.51 | text | pass (AAA) |
-| Keywords | `#FFA780` | `#191514` | 9.57 | text | pass (AAA) |
-| Functions | `#8DC9FA` | `#191514` | 10.24 | text | pass (AAA) |
-| Strings | `#B3DD98` | `#191514` | 11.83 | text | pass (AAA) |
-| Properties | `#F2A4C6` | `#191514` | 9.41 | text | pass (AAA) |
-| Numbers | `#F5C875` | `#191514` | 11.57 | text | pass (AAA) |
-| Types / classes | `#CDB0F5` | `#191514` | 9.60 | text | pass (AAA) |
-| Comments | `#B2A59B` | `#191514` | 7.55 | text | pass (AAA) |
-| Operators | `#E5B49C` | `#191514` | 9.79 | text | pass (AAA) |
-| Punctuation | `#D6C6BB` | `#191514` | 10.92 | text | pass (AAA) |
-| Regular expressions | `#7DD3C8` | `#191514` | 10.38 | text | pass (AAA) |
-| Escape sequences | `#FFA780` | `#191514` | 9.57 | text | pass (AAA) |
-| Decorators | `#7DD3C8` | `#191514` | 10.38 | text | pass (AAA) |
-| Namespaces | `#C9BCE0` | `#191514` | 10.14 | text | pass (AAA) |
-| HTML tags | `#FFA780` | `#191514` | 9.57 | text | pass (AAA) |
-| HTML attributes | `#F5C875` | `#191514` | 11.57 | text | pass (AAA) |
-| Invalid | `#FF7B72` | `#191514` | 7.19 | text | pass (AAA) |
-| Markdown headings | `#FFA780` | `#191514` | 9.57 | text | pass (AAA) |
+| Variables / plain text | `#D6CDC4` | `#191514` | 11.56 | text | pass (AAA) |
+| Keywords | `#E19D7F` | `#191514` | 8.05 | text | pass (AAA) |
+| Functions | `#7EB2DC` | `#191514` | 8.02 | text | pass (AAA) |
+| Strings | `#92B77A` | `#191514` | 8.01 | text | pass (AAA) |
+| Properties | `#DA9AB6` | `#191514` | 8.01 | text | pass (AAA) |
+| Numbers | `#CAA869` | `#191514` | 8.04 | text | pass (AAA) |
+| Types / classes | `#BBA1E0` | `#191514` | 8.02 | text | pass (AAA) |
+| Comments | `#B0A498` | `#191514` | 7.43 | text | pass (AAA) |
+| Operators | `#C79E8B` | `#191514` | 7.50 | text | pass (AAA) |
+| Punctuation | `#AF9E93` | `#191514` | 7.02 | text | pass (AAA) |
+| Regular expressions | `#7BB8B0` | `#191514` | 8.05 | text | pass (AAA) |
+| Escape sequences | `#E19D7F` | `#191514` | 8.05 | text | pass (AAA) |
+| Decorators | `#7BB8B0` | `#191514` | 8.05 | text | pass (AAA) |
+| Namespaces | `#AFA1C7` | `#191514` | 7.55 | text | pass (AAA) |
+| HTML tags | `#E19D7F` | `#191514` | 8.05 | text | pass (AAA) |
+| HTML attributes | `#CAA869` | `#191514` | 8.04 | text | pass (AAA) |
+| Invalid | `#EC847D` | `#191514` | 7.05 | text | pass (AAA) |
+| Markdown headings | `#E19D7F` | `#191514` | 8.05 | text | pass (AAA) |
 
 ### Syntax states
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Variables / plain text on current line | `#F4ECE5` | `#221C1A` | 14.39 | text | pass (AAA) |
-| Keywords on current line | `#FFA780` | `#221C1A` | 8.88 | text | pass (AAA) |
-| Functions on current line | `#8DC9FA` | `#221C1A` | 9.50 | text | pass (AAA) |
-| Strings on current line | `#B3DD98` | `#221C1A` | 10.98 | text | pass (AAA) |
-| Properties on current line | `#F2A4C6` | `#221C1A` | 8.73 | text | pass (AAA) |
-| Numbers on current line | `#F5C875` | `#221C1A` | 10.73 | text | pass (AAA) |
-| Types / classes on current line | `#CDB0F5` | `#221C1A` | 8.91 | text | pass (AAA) |
-| Comments on current line | `#B2A59B` | `#221C1A` | 7.00 | text | pass (AAA) |
-| Variables / plain text on selection | `#F4ECE5` | `#3E322D` | 10.58 | text | pass (AAA) |
-| Keywords on selection | `#FFA780` | `#3E322D` | 6.53 | text | pass |
-| Functions on selection | `#8DC9FA` | `#3E322D` | 6.99 | text | pass |
-| Strings on selection | `#B3DD98` | `#3E322D` | 8.07 | text | pass (AAA) |
-| Properties on selection | `#F2A4C6` | `#3E322D` | 6.42 | text | pass |
-| Numbers on selection | `#F5C875` | `#3E322D` | 7.89 | text | pass (AAA) |
-| Types / classes on selection | `#CDB0F5` | `#3E322D` | 6.55 | text | pass |
-| Comments on selection | `#B2A59B` | `#3E322D` | 5.15 | text | pass |
-| Variables / plain text on selection on current line | `#F4ECE5` | `#453731` | 9.75 | text | pass (AAA) |
-| Keywords on selection on current line | `#FFA780` | `#453731` | 6.02 | text | pass |
-| Functions on selection on current line | `#8DC9FA` | `#453731` | 6.44 | text | pass |
-| Strings on selection on current line | `#B3DD98` | `#453731` | 7.44 | text | pass (AAA) |
-| Properties on selection on current line | `#F2A4C6` | `#453731` | 5.91 | text | pass |
-| Numbers on selection on current line | `#F5C875` | `#453731` | 7.27 | text | pass (AAA) |
-| Types / classes on selection on current line | `#CDB0F5` | `#453731` | 6.03 | text | pass |
-| Comments on selection on current line | `#B2A59B` | `#453731` | 4.74 | text | pass |
-| Variables / plain text on inactive selection | `#F4ECE5` | `#332925` | 12.11 | text | pass (AAA) |
-| Keywords on inactive selection | `#FFA780` | `#332925` | 7.47 | text | pass (AAA) |
-| Functions on inactive selection | `#8DC9FA` | `#332925` | 7.99 | text | pass (AAA) |
-| Strings on inactive selection | `#B3DD98` | `#332925` | 9.24 | text | pass (AAA) |
-| Properties on inactive selection | `#F2A4C6` | `#332925` | 7.34 | text | pass (AAA) |
-| Numbers on inactive selection | `#F5C875` | `#332925` | 9.03 | text | pass (AAA) |
-| Types / classes on inactive selection | `#CDB0F5` | `#332925` | 7.49 | text | pass (AAA) |
-| Comments on inactive selection | `#B2A59B` | `#332925` | 5.89 | text | pass |
-| Variables / plain text on find match | `#F4ECE5` | `#4E381B` | 9.43 | text | pass (AAA) |
-| Keywords on find match | `#FFA780` | `#4E381B` | 5.82 | text | pass |
-| Functions on find match | `#8DC9FA` | `#4E381B` | 6.23 | text | pass |
-| Strings on find match | `#B3DD98` | `#4E381B` | 7.20 | text | pass (AAA) |
-| Properties on find match | `#F2A4C6` | `#4E381B` | 5.72 | text | pass |
-| Numbers on find match | `#F5C875` | `#4E381B` | 7.03 | text | pass (AAA) |
-| Types / classes on find match | `#CDB0F5` | `#4E381B` | 5.84 | text | pass |
-| Comments on find match | `#B2A59B` | `#4E381B` | 4.59 | text | pass |
-| Variables / plain text on find match highlight | `#F4ECE5` | `#45321A` | 10.43 | text | pass (AAA) |
-| Keywords on find match highlight | `#FFA780` | `#45321A` | 6.43 | text | pass |
-| Functions on find match highlight | `#8DC9FA` | `#45321A` | 6.88 | text | pass |
-| Strings on find match highlight | `#B3DD98` | `#45321A` | 7.95 | text | pass (AAA) |
-| Properties on find match highlight | `#F2A4C6` | `#45321A` | 6.32 | text | pass |
-| Numbers on find match highlight | `#F5C875` | `#45321A` | 7.77 | text | pass (AAA) |
-| Types / classes on find match highlight | `#CDB0F5` | `#45321A` | 6.45 | text | pass |
-| Comments on find match highlight | `#B2A59B` | `#45321A` | 5.07 | text | pass |
-| Variables / plain text on word highlight | `#F4ECE5` | `#272B30` | 12.19 | text | pass (AAA) |
-| Keywords on word highlight | `#FFA780` | `#272B30` | 7.52 | text | pass (AAA) |
-| Functions on word highlight | `#8DC9FA` | `#272B30` | 8.05 | text | pass (AAA) |
-| Strings on word highlight | `#B3DD98` | `#272B30` | 9.30 | text | pass (AAA) |
-| Properties on word highlight | `#F2A4C6` | `#272B30` | 7.39 | text | pass (AAA) |
-| Numbers on word highlight | `#F5C875` | `#272B30` | 9.09 | text | pass (AAA) |
-| Types / classes on word highlight | `#CDB0F5` | `#272B30` | 7.54 | text | pass (AAA) |
-| Comments on word highlight | `#B2A59B` | `#272B30` | 5.93 | text | pass |
-| Variables / plain text on diff inserted text | `#F4ECE5` | `#363C2C` | 9.77 | text | pass (AAA) |
-| Keywords on diff inserted text | `#FFA780` | `#363C2C` | 6.03 | text | pass |
-| Functions on diff inserted text | `#8DC9FA` | `#363C2C` | 6.45 | text | pass |
-| Strings on diff inserted text | `#B3DD98` | `#363C2C` | 7.45 | text | pass (AAA) |
-| Properties on diff inserted text | `#F2A4C6` | `#363C2C` | 5.93 | text | pass |
-| Numbers on diff inserted text | `#F5C875` | `#363C2C` | 7.28 | text | pass (AAA) |
-| Types / classes on diff inserted text | `#CDB0F5` | `#363C2C` | 6.05 | text | pass |
-| Comments on diff inserted text | `#B2A59B` | `#363C2C` | 4.76 | text | pass |
-| Variables / plain text on diff removed text | `#F4ECE5` | `#472A27` | 11.04 | text | pass (AAA) |
-| Keywords on diff removed text | `#FFA780` | `#472A27` | 6.81 | text | pass |
-| Functions on diff removed text | `#8DC9FA` | `#472A27` | 7.29 | text | pass (AAA) |
-| Strings on diff removed text | `#B3DD98` | `#472A27` | 8.42 | text | pass (AAA) |
-| Properties on diff removed text | `#F2A4C6` | `#472A27` | 6.69 | text | pass |
-| Numbers on diff removed text | `#F5C875` | `#472A27` | 8.23 | text | pass (AAA) |
-| Types / classes on diff removed text | `#CDB0F5` | `#472A27` | 6.83 | text | pass |
-| Comments on diff removed text | `#B2A59B` | `#472A27` | 5.37 | text | pass |
-| Variables / plain text on debug stack frame | `#F4ECE5` | `#3A3022` | 11.06 | text | pass (AAA) |
-| Keywords on debug stack frame | `#FFA780` | `#3A3022` | 6.82 | text | pass |
-| Functions on debug stack frame | `#8DC9FA` | `#3A3022` | 7.30 | text | pass (AAA) |
-| Strings on debug stack frame | `#B3DD98` | `#3A3022` | 8.43 | text | pass (AAA) |
-| Properties on debug stack frame | `#F2A4C6` | `#3A3022` | 6.71 | text | pass |
-| Numbers on debug stack frame | `#F5C875` | `#3A3022` | 8.24 | text | pass (AAA) |
-| Types / classes on debug stack frame | `#CDB0F5` | `#3A3022` | 6.84 | text | pass |
-| Comments on debug stack frame | `#B2A59B` | `#3A3022` | 5.38 | text | pass |
-| Variables / plain text on merge: current change | `#F4ECE5` | `#2A2D22` | 12.01 | text | pass (AAA) |
-| Keywords on merge: current change | `#FFA780` | `#2A2D22` | 7.41 | text | pass (AAA) |
-| Functions on merge: current change | `#8DC9FA` | `#2A2D22` | 7.93 | text | pass (AAA) |
-| Strings on merge: current change | `#B3DD98` | `#2A2D22` | 9.16 | text | pass (AAA) |
-| Properties on merge: current change | `#F2A4C6` | `#2A2D22` | 7.28 | text | pass (AAA) |
-| Numbers on merge: current change | `#F5C875` | `#2A2D22` | 8.95 | text | pass (AAA) |
-| Types / classes on merge: current change | `#CDB0F5` | `#2A2D22` | 7.43 | text | pass (AAA) |
-| Comments on merge: current change | `#B2A59B` | `#2A2D22` | 5.84 | text | pass |
-| Variables / plain text on merge: incoming change | `#F4ECE5` | `#272B30` | 12.19 | text | pass (AAA) |
-| Keywords on merge: incoming change | `#FFA780` | `#272B30` | 7.52 | text | pass (AAA) |
-| Functions on merge: incoming change | `#8DC9FA` | `#272B30` | 8.05 | text | pass (AAA) |
-| Strings on merge: incoming change | `#B3DD98` | `#272B30` | 9.30 | text | pass (AAA) |
-| Properties on merge: incoming change | `#F2A4C6` | `#272B30` | 7.39 | text | pass (AAA) |
-| Numbers on merge: incoming change | `#F5C875` | `#272B30` | 9.09 | text | pass (AAA) |
-| Types / classes on merge: incoming change | `#CDB0F5` | `#272B30` | 7.54 | text | pass (AAA) |
-| Comments on merge: incoming change | `#B2A59B` | `#272B30` | 5.93 | text | pass |
+| Variables / plain text on current line | `#D6CDC4` | `#221C1A` | 10.72 | text | pass (AAA) |
+| Keywords on current line | `#E19D7F` | `#221C1A` | 7.47 | text | pass (AAA) |
+| Functions on current line | `#7EB2DC` | `#221C1A` | 7.44 | text | pass (AAA) |
+| Strings on current line | `#92B77A` | `#221C1A` | 7.43 | text | pass (AAA) |
+| Properties on current line | `#DA9AB6` | `#221C1A` | 7.43 | text | pass (AAA) |
+| Numbers on current line | `#CAA869` | `#221C1A` | 7.46 | text | pass (AAA) |
+| Types / classes on current line | `#BBA1E0` | `#221C1A` | 7.44 | text | pass (AAA) |
+| Comments on current line | `#B0A498` | `#221C1A` | 6.89 | text | pass |
+| Variables / plain text on selection | `#D6CDC4` | `#3E322D` | 7.88 | text | pass (AAA) |
+| Keywords on selection | `#E19D7F` | `#3E322D` | 5.49 | text | pass |
+| Functions on selection | `#7EB2DC` | `#3E322D` | 5.47 | text | pass |
+| Strings on selection | `#92B77A` | `#3E322D` | 5.46 | text | pass |
+| Properties on selection | `#DA9AB6` | `#3E322D` | 5.46 | text | pass |
+| Numbers on selection | `#CAA869` | `#3E322D` | 5.48 | text | pass |
+| Types / classes on selection | `#BBA1E0` | `#3E322D` | 5.47 | text | pass |
+| Comments on selection | `#B0A498` | `#3E322D` | 5.07 | text | pass |
+| Variables / plain text on selection on current line | `#D6CDC4` | `#453731` | 7.26 | text | pass (AAA) |
+| Keywords on selection on current line | `#E19D7F` | `#453731` | 5.06 | text | pass |
+| Functions on selection on current line | `#7EB2DC` | `#453731` | 5.04 | text | pass |
+| Strings on selection on current line | `#92B77A` | `#453731` | 5.03 | text | pass |
+| Properties on selection on current line | `#DA9AB6` | `#453731` | 5.03 | text | pass |
+| Numbers on selection on current line | `#CAA869` | `#453731` | 5.05 | text | pass |
+| Types / classes on selection on current line | `#BBA1E0` | `#453731` | 5.04 | text | pass |
+| Comments on selection on current line | `#B0A498` | `#453731` | 4.67 | text | pass |
+| Variables / plain text on inactive selection | `#D6CDC4` | `#332925` | 9.02 | text | pass (AAA) |
+| Keywords on inactive selection | `#E19D7F` | `#332925` | 6.28 | text | pass |
+| Functions on inactive selection | `#7EB2DC` | `#332925` | 6.26 | text | pass |
+| Strings on inactive selection | `#92B77A` | `#332925` | 6.25 | text | pass |
+| Properties on inactive selection | `#DA9AB6` | `#332925` | 6.25 | text | pass |
+| Numbers on inactive selection | `#CAA869` | `#332925` | 6.28 | text | pass |
+| Types / classes on inactive selection | `#BBA1E0` | `#332925` | 6.26 | text | pass |
+| Comments on inactive selection | `#B0A498` | `#332925` | 5.80 | text | pass |
+| Variables / plain text on find match | `#D6CDC4` | `#4E381B` | 7.03 | text | pass (AAA) |
+| Keywords on find match | `#E19D7F` | `#4E381B` | 4.90 | text | pass |
+| Functions on find match | `#7EB2DC` | `#4E381B` | 4.87 | text | pass |
+| Strings on find match | `#92B77A` | `#4E381B` | 4.87 | text | pass |
+| Properties on find match | `#DA9AB6` | `#4E381B` | 4.87 | text | pass |
+| Numbers on find match | `#CAA869` | `#4E381B` | 4.89 | text | pass |
+| Types / classes on find match | `#BBA1E0` | `#4E381B` | 4.87 | text | pass |
+| Comments on find match | `#B0A498` | `#4E381B` | 4.52 | text | pass |
+| Variables / plain text on find match highlight | `#D6CDC4` | `#45321A` | 7.77 | text | pass (AAA) |
+| Keywords on find match highlight | `#E19D7F` | `#45321A` | 5.41 | text | pass |
+| Functions on find match highlight | `#7EB2DC` | `#45321A` | 5.39 | text | pass |
+| Strings on find match highlight | `#92B77A` | `#45321A` | 5.38 | text | pass |
+| Properties on find match highlight | `#DA9AB6` | `#45321A` | 5.38 | text | pass |
+| Numbers on find match highlight | `#CAA869` | `#45321A` | 5.40 | text | pass |
+| Types / classes on find match highlight | `#BBA1E0` | `#45321A` | 5.39 | text | pass |
+| Comments on find match highlight | `#B0A498` | `#45321A` | 4.99 | text | pass |
+| Variables / plain text on word highlight | `#D6CDC4` | `#272B30` | 9.08 | text | pass (AAA) |
+| Keywords on word highlight | `#E19D7F` | `#272B30` | 6.33 | text | pass |
+| Functions on word highlight | `#7EB2DC` | `#272B30` | 6.30 | text | pass |
+| Strings on word highlight | `#92B77A` | `#272B30` | 6.29 | text | pass |
+| Properties on word highlight | `#DA9AB6` | `#272B30` | 6.29 | text | pass |
+| Numbers on word highlight | `#CAA869` | `#272B30` | 6.32 | text | pass |
+| Types / classes on word highlight | `#BBA1E0` | `#272B30` | 6.30 | text | pass |
+| Comments on word highlight | `#B0A498` | `#272B30` | 5.84 | text | pass |
+| Variables / plain text on diff inserted text | `#D6CDC4` | `#363C2C` | 7.28 | text | pass (AAA) |
+| Keywords on diff inserted text | `#E19D7F` | `#363C2C` | 5.07 | text | pass |
+| Functions on diff inserted text | `#7EB2DC` | `#363C2C` | 5.05 | text | pass |
+| Strings on diff inserted text | `#92B77A` | `#363C2C` | 5.04 | text | pass |
+| Properties on diff inserted text | `#DA9AB6` | `#363C2C` | 5.04 | text | pass |
+| Numbers on diff inserted text | `#CAA869` | `#363C2C` | 5.06 | text | pass |
+| Types / classes on diff inserted text | `#BBA1E0` | `#363C2C` | 5.05 | text | pass |
+| Comments on diff inserted text | `#B0A498` | `#363C2C` | 4.68 | text | pass |
+| Variables / plain text on diff removed text | `#D6CDC4` | `#472A27` | 8.22 | text | pass (AAA) |
+| Keywords on diff removed text | `#E19D7F` | `#472A27` | 5.73 | text | pass |
+| Functions on diff removed text | `#7EB2DC` | `#472A27` | 5.70 | text | pass |
+| Strings on diff removed text | `#92B77A` | `#472A27` | 5.70 | text | pass |
+| Properties on diff removed text | `#DA9AB6` | `#472A27` | 5.70 | text | pass |
+| Numbers on diff removed text | `#CAA869` | `#472A27` | 5.72 | text | pass |
+| Types / classes on diff removed text | `#BBA1E0` | `#472A27` | 5.70 | text | pass |
+| Comments on diff removed text | `#B0A498` | `#472A27` | 5.29 | text | pass |
+| Variables / plain text on debug stack frame | `#D6CDC4` | `#3A3022` | 8.24 | text | pass (AAA) |
+| Keywords on debug stack frame | `#E19D7F` | `#3A3022` | 5.74 | text | pass |
+| Functions on debug stack frame | `#7EB2DC` | `#3A3022` | 5.71 | text | pass |
+| Strings on debug stack frame | `#92B77A` | `#3A3022` | 5.71 | text | pass |
+| Properties on debug stack frame | `#DA9AB6` | `#3A3022` | 5.71 | text | pass |
+| Numbers on debug stack frame | `#CAA869` | `#3A3022` | 5.73 | text | pass |
+| Types / classes on debug stack frame | `#BBA1E0` | `#3A3022` | 5.71 | text | pass |
+| Comments on debug stack frame | `#B0A498` | `#3A3022` | 5.30 | text | pass |
+| Variables / plain text on merge: current change | `#D6CDC4` | `#2A2D22` | 8.94 | text | pass (AAA) |
+| Keywords on merge: current change | `#E19D7F` | `#2A2D22` | 6.23 | text | pass |
+| Functions on merge: current change | `#7EB2DC` | `#2A2D22` | 6.21 | text | pass |
+| Strings on merge: current change | `#92B77A` | `#2A2D22` | 6.20 | text | pass |
+| Properties on merge: current change | `#DA9AB6` | `#2A2D22` | 6.20 | text | pass |
+| Numbers on merge: current change | `#CAA869` | `#2A2D22` | 6.22 | text | pass |
+| Types / classes on merge: current change | `#BBA1E0` | `#2A2D22` | 6.20 | text | pass |
+| Comments on merge: current change | `#B0A498` | `#2A2D22` | 5.75 | text | pass |
+| Variables / plain text on merge: incoming change | `#D6CDC4` | `#272B30` | 9.08 | text | pass (AAA) |
+| Keywords on merge: incoming change | `#E19D7F` | `#272B30` | 6.33 | text | pass |
+| Functions on merge: incoming change | `#7EB2DC` | `#272B30` | 6.30 | text | pass |
+| Strings on merge: incoming change | `#92B77A` | `#272B30` | 6.29 | text | pass |
+| Properties on merge: incoming change | `#DA9AB6` | `#272B30` | 6.29 | text | pass |
+| Numbers on merge: incoming change | `#CAA869` | `#272B30` | 6.32 | text | pass |
+| Types / classes on merge: incoming change | `#BBA1E0` | `#272B30` | 6.30 | text | pass |
+| Comments on merge: incoming change | `#B0A498` | `#272B30` | 5.84 | text | pass |
 
 ### Side bar
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Side bar text | `#F6E9DD` | `#35241F` | 12.38 | text | pass (AAA) |
-| Side bar title | `#F6E9DD` | `#35241F` | 12.38 | text | pass (AAA) |
-| Section header | `#F6E9DD` | `#3D2A24` | 11.33 | text | pass (AAA) |
-| Text on hovered row | `#F6E9DD` | `#43322C` | 10.18 | text | pass (AAA) |
-| Text on inactive selection | `#F6E9DD` | `#3E2C26` | 11.06 | text | pass (AAA) |
-| Text on focused selection | `#FFF8F2` | `#4E372F` | 10.44 | text | pass (AAA) |
-| Path descriptions (70% opacity) | `#F6E9DDB3` | `#35241F` | 6.83 | text | pass |
+| Side bar text | `#E3D7CC` | `#35241F` | 10.44 | text | pass (AAA) |
+| Side bar title | `#E3D7CC` | `#35241F` | 10.44 | text | pass (AAA) |
+| Section header | `#E3D7CC` | `#3D2A24` | 9.55 | text | pass (AAA) |
+| Text on hovered row | `#E3D7CC` | `#43322C` | 8.58 | text | pass (AAA) |
+| Text on inactive selection | `#E3D7CC` | `#3E2C26` | 9.33 | text | pass (AAA) |
+| Text on focused selection | `#EDE3DA` | `#4E372F` | 8.68 | text | pass (AAA) |
+| Path descriptions (70% opacity) | `#E3D7CCB3` | `#35241F` | 5.93 | text | pass |
 | Focus outline on side bar | `#C9957C` | `#35241F` | 5.67 | ui | pass |
 | Indent guides | `#F6E9DD2E` | `#35241F` | 1.70 | info | info |
 | Search results info | `#CDB8AA` | `#35241F` | 7.75 | text | pass (AAA) |
@@ -537,28 +537,28 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Title | `#DCCDC2` | `#251C19` | 10.77 | text | pass (AAA) |
+| Title | `#CFC1B6` | `#251C19` | 9.50 | text | pass (AAA) |
 | Title (inactive window) | `#A08F85` | `#251C19` | 5.37 | secondary | pass |
-| Command center | `#DCCDC2` | `#2D2421` | 9.78 | text | pass (AAA) |
+| Command center | `#CFC1B6` | `#2D2421` | 8.63 | text | pass (AAA) |
 
 ### Status bar
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Status bar text | `#DCCDC2` | `#251C19` | 10.77 | text | pass (AAA) |
+| Status bar text | `#CFC1B6` | `#251C19` | 9.50 | text | pass (AAA) |
 | Remote indicator | `#2A1A14` | `#E5B49C` | 9.03 | text | pass (AAA) |
 | Error item | `#1F1610` | `#FF7B72` | 7.05 | text | pass (AAA) |
 | Warning item | `#FFE3B5` | `#4A3418` | 9.42 | text | pass (AAA) |
 | Debugging | `#FFE3B5` | `#4A3418` | 9.42 | text | pass (AAA) |
-| Text on hovered item | `#DCCDC2` | `#352C28` | 8.79 | text | pass (AAA) |
+| Text on hovered item | `#CFC1B6` | `#352C28` | 7.75 | text | pass (AAA) |
 
 ### Tabs
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Active tab | `#F4ECE5` | `#191514` | 15.51 | text | pass (AAA) |
+| Active tab | `#D6CDC4` | `#191514` | 11.56 | text | pass (AAA) |
 | Inactive tab | `#A08F85` | `#251C19` | 5.37 | text | pass |
-| Active tab (unfocused group) | `#F4ECE5BF` | `#191514` | 9.05 | text | pass (AAA) |
+| Active tab (unfocused group) | `#D6CDC4BF` | `#191514` | 6.95 | text | pass |
 | Inactive tab (unfocused group) | `#A08F85CC` | `#251C19` | 3.93 | secondary | pass |
 | Active tab indicator | `#E5B49C` | `#191514` | 9.79 | ui | pass (AAA) |
 | Modified file label (active tab) | `#F2C26B` | `#191514` | 10.96 | text | pass (AAA) |
@@ -568,72 +568,72 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Input text | `#F4ECE5` | `#2C221F` | 13.26 | text | pass (AAA) |
+| Input text | `#D6CDC4` | `#2C221F` | 9.88 | text | pass (AAA) |
 | Placeholder | `#9A8B82` | `#2C221F` | 4.71 | text | pass |
 | Input border vs editor | `#7A665C` | `#191514` | 3.35 | ui | pass |
 | Input field vs side bar | `#2C221F` | `#35241F` | 1.05 | info | info |
-| Dropdown text | `#F4ECE5` | `#2C221F` | 13.26 | text | pass (AAA) |
+| Dropdown text | `#D6CDC4` | `#2C221F` | 9.88 | text | pass (AAA) |
 | Checkbox border vs editor | `#7A665C` | `#191514` | 3.35 | ui | pass |
 | Focus border vs editor | `#C9957C` | `#191514` | 6.97 | ui | pass |
 | Primary button | `#2A1A14` | `#E5B49C` | 9.03 | text | pass (AAA) |
 | Primary button (hover) | `#2A1A14` | `#EEC5B0` | 10.55 | text | pass (AAA) |
-| Secondary button | `#F4ECE5` | `#3A2C27` | 11.45 | text | pass (AAA) |
-| Validation error message | `#F4ECE5` | `#3A1F1C` | 12.91 | text | pass (AAA) |
-| Keybinding label | `#F4ECE5` | `#382E2B` | 11.28 | text | pass (AAA) |
+| Secondary button | `#D6CDC4` | `#3A2C27` | 8.53 | text | pass (AAA) |
+| Validation error message | `#D6CDC4` | `#3A1F1C` | 9.61 | text | pass (AAA) |
+| Keybinding label | `#D6CDC4` | `#382E2B` | 8.40 | text | pass (AAA) |
 
 ### Widgets
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Widget text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
+| Widget text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
 | Widget border vs editor | `#43342E` | `#191514` | 1.53 | info | info |
 | Description text on widgets | `#B8A99F` | `#2A201D` | 6.97 | text | pass |
 | Description text on editor | `#B8A99F` | `#191514` | 7.95 | text | pass (AAA) |
 | Description text on side bar | `#B8A99F` | `#35241F` | 6.47 | text | pass |
-| Links | `#8DC9FA` | `#191514` | 10.24 | text | pass (AAA) |
-| Links on widgets | `#8DC9FA` | `#2A201D` | 8.97 | text | pass (AAA) |
-| Hover text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
-| Suggest text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
-| Suggest selected | `#F4ECE5` | `#3A2A24` | 11.70 | text | pass (AAA) |
+| Links | `#7EB2DC` | `#191514` | 8.02 | text | pass (AAA) |
+| Links on widgets | `#7EB2DC` | `#2A201D` | 7.02 | text | pass (AAA) |
+| Hover text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
+| Suggest text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
+| Suggest selected | `#D6CDC4` | `#3A2A24` | 8.71 | text | pass (AAA) |
 | Suggest match highlight | `#F5C875` | `#2A201D` | 10.13 | text | pass (AAA) |
 | Suggest match on selected row | `#F5C875` | `#3A2A24` | 8.72 | text | pass (AAA) |
-| Quick pick text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
-| Quick pick focused row | `#FFF8F2` | `#4E372F` | 10.44 | text | pass (AAA) |
+| Quick pick text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
+| Quick pick focused row | `#EDE3DA` | `#4E372F` | 8.68 | text | pass (AAA) |
 | Quick pick match highlight | `#F5C875` | `#2A201D` | 10.13 | text | pass (AAA) |
 | Quick pick match on focused row | `#FFD99A` | `#4E372F` | 8.18 | text | pass (AAA) |
 | Quick pick group label | `#E5B49C` | `#2A201D` | 8.57 | text | pass (AAA) |
-| Menu text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
-| Menu selection | `#FFF8F2` | `#4E372F` | 10.44 | text | pass (AAA) |
-| Notification text | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
-| Notification link | `#8DC9FA` | `#2A201D` | 8.97 | text | pass (AAA) |
+| Menu text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
+| Menu selection | `#EDE3DA` | `#4E372F` | 8.68 | text | pass (AAA) |
+| Notification text | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
+| Notification link | `#7EB2DC` | `#2A201D` | 7.02 | text | pass (AAA) |
 | Notification error icon | `#FF7B72` | `#2A201D` | 6.30 | ui | pass |
 | Notification warning icon | `#F2B866` | `#2A201D` | 8.94 | ui | pass (AAA) |
 | Notification info icon | `#8DC9FA` | `#2A201D` | 8.97 | ui | pass (AAA) |
-| Peek result file | `#F4ECE5` | `#221B19` | 14.51 | text | pass (AAA) |
+| Peek result file | `#D6CDC4` | `#221B19` | 10.81 | text | pass (AAA) |
 | Peek result line | `#B8A99F` | `#221B19` | 7.44 | text | pass (AAA) |
-| Peek selected result | `#F4ECE5` | `#3A2A24` | 11.70 | text | pass (AAA) |
-| Peek title | `#F4ECE5` | `#2A201D` | 13.59 | text | pass (AAA) |
+| Peek selected result | `#D6CDC4` | `#3A2A24` | 8.71 | text | pass (AAA) |
+| Peek title | `#D6CDC4` | `#2A201D` | 10.12 | text | pass (AAA) |
 | Error text | `#FF7B72` | `#2A201D` | 6.30 | text | pass |
-| Settings header | `#F4ECE5` | `#191514` | 15.51 | text | pass (AAA) |
+| Settings header | `#D6CDC4` | `#191514` | 11.56 | text | pass (AAA) |
 | Settings modified indicator | `#E5B49C` | `#191514` | 9.79 | ui | pass (AAA) |
-| Banner | `#F4ECE5` | `#3A2A24` | 11.70 | text | pass (AAA) |
-| Welcome tile text | `#F4ECE5` | `#221B19` | 14.51 | text | pass (AAA) |
+| Banner | `#D6CDC4` | `#3A2A24` | 8.71 | text | pass (AAA) |
+| Welcome tile text | `#D6CDC4` | `#221B19` | 10.81 | text | pass (AAA) |
 
 ### Panel
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Panel text (floating layout) | `#F4ECE5` | `#1D1816` | 15.05 | text | pass (AAA) |
-| Panel text (classic layout) | `#F4ECE5` | `#1D1816` | 15.05 | text | pass (AAA) |
-| Active panel title | `#F4ECE5` | `#1D1816` | 15.05 | text | pass (AAA) |
+| Panel text (floating layout) | `#D6CDC4` | `#1D1816` | 11.21 | text | pass (AAA) |
+| Panel text (classic layout) | `#D6CDC4` | `#1D1816` | 11.21 | text | pass (AAA) |
+| Active panel title | `#D6CDC4` | `#1D1816` | 11.21 | text | pass (AAA) |
 | Inactive panel title | `#B8A99F` | `#1D1816` | 7.71 | text | pass (AAA) |
 | Active panel indicator | `#E5B49C` | `#1D1816` | 9.49 | ui | pass (AAA) |
 | Problems error icon | `#FF7B72` | `#1D1816` | 6.97 | ui | pass |
 | Problems warning icon | `#F2B866` | `#1D1816` | 9.90 | ui | pass (AAA) |
 | Problems info icon | `#8DC9FA` | `#1D1816` | 9.94 | ui | pass (AAA) |
-| Panel text on hovered row | `#F4ECE5` | `#2C2724` | 12.63 | text | pass (AAA) |
-| Panel text on inactive selection | `#F4ECE5` | `#3E2C26` | 11.28 | text | pass (AAA) |
-| Panel text on focused selection | `#FFF8F2` | `#4E372F` | 10.44 | text | pass (AAA) |
+| Panel text on hovered row | `#D6CDC4` | `#2C2724` | 9.41 | text | pass (AAA) |
+| Panel text on inactive selection | `#D6CDC4` | `#3E2C26` | 8.40 | text | pass (AAA) |
+| Panel text on focused selection | `#EDE3DA` | `#4E372F` | 8.68 | text | pass (AAA) |
 | Debug console error | `#FF7B72` | `#1D1816` | 6.97 | text | pass |
 | Debug console warning | `#F2B866` | `#1D1816` | 9.90 | text | pass (AAA) |
 | Debug console info | `#8DC9FA` | `#1D1816` | 9.94 | text | pass (AAA) |
@@ -642,22 +642,22 @@ claim of full WCAG conformance. See [ACCESSIBILITY.md](ACCESSIBILITY.md) for con
 
 | Pair | Foreground | Background | Ratio | Level | Result |
 | --- | --- | --- | ---: | --- | --- |
-| Terminal text | `#F4ECE5` | `#1D1816` | 15.05 | text | pass (AAA) |
-| Terminal text on selection | `#F4ECE5` | `#4F3F38` | 8.56 | text | pass (AAA) |
+| Terminal text | `#D6CDC4` | `#1D1816` | 11.21 | text | pass (AAA) |
+| Terminal text on selection | `#D6CDC4` | `#4F3F38` | 6.37 | text | pass |
 | Terminal cursor | `#E5B49C` | `#1D1816` | 9.49 | ui | pass (AAA) |
 | ANSI black | `#4A3B35` | `#1D1816` | 1.65 | info | info |
 | ANSI bright black | `#9A8B82` | `#1D1816` | 5.35 | secondary | pass |
-| ANSI red | `#FF7B72` | `#1D1816` | 6.97 | text | pass |
-| ANSI bright red | `#FF9E96` | `#1D1816` | 8.86 | text | pass (AAA) |
-| ANSI green | `#A8D88A` | `#1D1816` | 10.76 | text | pass (AAA) |
-| ANSI bright green | `#C3E8A9` | `#1D1816` | 12.92 | text | pass (AAA) |
-| ANSI yellow | `#F5C875` | `#1D1816` | 11.22 | text | pass (AAA) |
-| ANSI bright yellow | `#FFDA94` | `#1D1816` | 13.15 | text | pass (AAA) |
-| ANSI blue | `#8DC9FA` | `#1D1816` | 9.94 | text | pass (AAA) |
-| ANSI bright blue | `#B0DAFC` | `#1D1816` | 11.96 | text | pass (AAA) |
-| ANSI magenta | `#F2A4C6` | `#1D1816` | 9.13 | text | pass (AAA) |
-| ANSI bright magenta | `#F7C1D9` | `#1D1816` | 11.37 | text | pass (AAA) |
-| ANSI cyan | `#7DD3C8` | `#1D1816` | 10.07 | text | pass (AAA) |
-| ANSI bright cyan | `#A3E4DA` | `#1D1816` | 12.28 | text | pass (AAA) |
-| ANSI white | `#E3D6CC` | `#1D1816` | 12.35 | text | pass (AAA) |
-| ANSI bright white | `#FFF8F2` | `#1D1816` | 16.71 | text | pass (AAA) |
+| ANSI red | `#E4918B` | `#1D1816` | 7.30 | text | pass (AAA) |
+| ANSI bright red | `#EAADA7` | `#1D1816` | 9.24 | text | pass (AAA) |
+| ANSI green | `#88B36E` | `#1D1816` | 7.30 | text | pass (AAA) |
+| ANSI bright green | `#A2C787` | `#1D1816` | 9.26 | text | pass (AAA) |
+| ANSI yellow | `#CBA153` | `#1D1816` | 7.34 | text | pass (AAA) |
+| ANSI bright yellow | `#DDB76E` | `#1D1816` | 9.27 | text | pass (AAA) |
+| ANSI blue | `#76ADD9` | `#1D1816` | 7.33 | text | pass (AAA) |
+| ANSI bright blue | `#97C1E3` | `#1D1816` | 9.25 | text | pass (AAA) |
+| ANSI magenta | `#D793B1` | `#1D1816` | 7.28 | text | pass (AAA) |
+| ANSI bright magenta | `#E2ADC4` | `#1D1816` | 9.22 | text | pass (AAA) |
+| ANSI cyan | `#6FB3AA` | `#1D1816` | 7.29 | text | pass (AAA) |
+| ANSI bright cyan | `#8DC7BE` | `#1D1816` | 9.25 | text | pass (AAA) |
+| ANSI white | `#CFC3BA` | `#1D1816` | 10.19 | text | pass (AAA) |
+| ANSI bright white | `#EDE3DA` | `#1D1816` | 13.90 | text | pass (AAA) |
