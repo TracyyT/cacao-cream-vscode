@@ -32,12 +32,12 @@ These screenshots were captured from VS Code with the packaged extension install
 
 ## Installation
 
-**From the Marketplace** (once published): open the Extensions view (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>), search for **Cacao Cream** and select **Install**.
+**From the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=TracyyT.cacao-cream):** open the Extensions view (<kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>), search for **Cacao Cream** and select **Install**.
 
 **From a VSIX file:**
 
 ```sh
-code --install-extension cacao-cream-0.1.0.vsix
+code --install-extension cacao-cream-<version>.vsix
 ```
 
 ## Selecting a theme
@@ -118,7 +118,7 @@ npm run package     # build dist/cacao-cream-<version>.vsix
 ```
 
 - Colors are defined once in [`src/palettes`](src/palettes) and mapped to VS Code identifiers in [`src/theme-builder`](src/theme-builder). The generated files in `themes/` are committed, and CI checks that they are up to date.
-- `npm run screenshots` opens VS Code with a temporary profile, extensions folder and fixture workspace. It captures both themes and audits rendered text contrast. Add `-- --vsix dist/cacao-cream-0.1.0.vsix` to test the packaged extension. Your own VS Code configuration is not touched.
+- `npm run screenshots` opens VS Code with a temporary profile, extensions folder and fixture workspace. It captures both themes and audits rendered text contrast. Add `-- --vsix dist/cacao-cream-<version>.vsix` to test the packaged extension. Your own VS Code configuration is not touched.
 - To try local changes, press <kbd>F5</kbd> in VS Code, or run `code --extensionDevelopmentPath="$PWD"`.
 - [`scripts/extract-color-ids.mjs`](scripts/extract-color-ids.mjs) refreshes the list of known workbench color identifiers from a local VS Code installation.
 

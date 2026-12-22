@@ -109,6 +109,17 @@ export default {
     quickFocusFg: '#FBF6F2',
   },
 
+  // Secondary side bar (Chat). VS Code paints it with sideBar.background, so
+  // depth comes from a deeper title band and dark translucent bubbles, which
+  // also read well if chat is opened in a light editor tab.
+  chat: {
+    titleBg: '#4E372E',
+    requestBubble: '#1E120E38',
+    requestBubbleHover: '#1E120E4D',
+    requestBackground: '#1E120E1A',
+    requestBorder: '#B89A8A59',
+  },
+
   // Symbol icons appear both in the brown side bar (Outline) and light widgets.
   symbol: {
     keyword: '#C06B4E',

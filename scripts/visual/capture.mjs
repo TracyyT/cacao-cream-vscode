@@ -5,7 +5,7 @@
 //
 // Usage:
 //   npm run screenshots                       # load the extension from source
-//   npm run screenshots -- --vsix dist/cacao-cream-0.1.0.vsix
+//   npm run screenshots -- --vsix dist/cacao-cream-<version>.vsix
 //   npm run screenshots -- --out assets/screenshots   # refresh README images
 // Options: --code <cli>  (default "code"), --port <n> (default 9333), --keep (leave temp dirs)
 import { execFileSync, spawn } from 'node:child_process';

@@ -4,7 +4,7 @@ import { withAlpha } from './color.mjs';
 const T = '#00000000'; // transparent
 
 export function buildWorkbenchColors(p) {
-  const { core, surface: s, text: t, border: b, accentAlt: a, editor: e, status: st, git, diff, terminal: term, list: l, syntax: sx, symbol: sym, testing: tst } = p;
+  const { core, surface: s, text: t, border: b, accentAlt: a, editor: e, status: st, git, diff, terminal: term, list: l, syntax: sx, symbol: sym, testing: tst, chat } = p;
   const light = p.type === 'light';
 
   const colors = {
@@ -84,7 +84,7 @@ export function buildWorkbenchColors(p) {
     'sideBar.border': b.sidebar,
     'sideBar.dropBackground': withAlpha(core.sidebarFg, 0.12),
     'sideBarTitle.foreground': core.sidebarFg,
-    'sideBarTitle.background': core.sidebarBg,
+    'sideBarTitle.background': chat.titleBg,
     'sideBarSectionHeader.background': s.sidebarRaised,
     'sideBarSectionHeader.foreground': core.sidebarFg,
     'sideBarSectionHeader.border': b.sidebar,
@@ -739,8 +739,10 @@ export function buildWorkbenchColors(p) {
     'notebookStatusRunningIcon.foreground': core.accent,
 
     // ── Chat / inline chat ───────────────────────────────────────────
-    'chat.requestBackground': light ? '#EFE8E3' : '#221B19',
-    'chat.requestBorder': b.subtle,
+    'chat.requestBackground': chat.requestBackground,
+    'chat.requestBorder': chat.requestBorder,
+    'chat.requestBubbleBackground': chat.requestBubble,
+    'chat.requestBubbleHoverBackground': chat.requestBubbleHover,
     'chat.slashCommandBackground': withAlpha(sx.function, 0.14),
     'chat.slashCommandForeground': sx.function,
     'chat.avatarBackground': s.raisedBg,
