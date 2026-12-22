@@ -20,16 +20,16 @@ Cacao Cream is designed to be readable for long sessions. This document explains
 | | Light | Dark |
 | --- | --- | --- |
 | Required pairs passing | 241 / 241 | 254 / 254 |
-| Editor text | 15.0:1 | 15.5:1 |
-| Side bar text | 8.0:1 | 12.4:1 |
-| Terminal text | 14.1:1 | 15.1:1 |
-| Lowest approved syntax color | numbers 5.8:1 | comments 7.6:1 |
+| Editor text | 15.0:1 | 11.6:1 |
+| Side bar text | 8.0:1 | 10.4:1 |
+| Terminal text | 14.1:1 | 11.2:1 |
+| Lowest approved syntax color | numbers 5.8:1 | comments 7.4:1 |
 
 Every approved syntax color passes 4.5:1 on its editor background, on the current line, under selection, find matches, word highlights, diff and merge backgrounds, and the debug stack frame.
 
 ## Adjustments made
 
-No approved palette color was changed. During validation these *derived* values were tuned:
+Version 0.1.2 softened the dark theme's text and syntax colors on purpose. Text now sits near 11.5:1 instead of 15.5:1, and syntax colors near 8:1 instead of 9 to 12:1, which cuts glare while staying well above AAA (7:1). No other approved color was changed. During validation these *derived* values were tuned:
 
 - **Selection, find match and diff overlays were lightened.** Their opacity was reduced until every approved syntax color stays above 4.5:1 underneath them. Examples: light selection `#6841311F`, dark find match `#C98A2A4D`.
 - **Input and checkbox borders were made stronger** to reach 3:1 against the editor (light `#968276`, dark `#7A665C`).

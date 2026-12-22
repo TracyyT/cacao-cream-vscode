@@ -41,11 +41,11 @@ test('approved core palette is preserved in the palette sources', () => {
   });
   assert.deepEqual(palettes.dark.core, {
     editorBg: '#191514', sidebarBg: '#35241F', outerBg: '#251C19',
-    accent: '#E5B49C', sidebarFg: '#F6E9DD', editorFg: '#F4ECE5',
+    accent: '#E5B49C', sidebarFg: '#E3D7CC', editorFg: '#D6CDC4',
   });
   const approvedSyntax = {
     light: ['#211A17', '#82301C', '#164D85', '#285D24', '#85204D', '#85500C', '#603582', '#62594F'],
-    dark: ['#F4ECE5', '#FFA780', '#8DC9FA', '#B3DD98', '#F2A4C6', '#F5C875', '#CDB0F5', '#B2A59B'],
+    dark: ['#D6CDC4', '#E19D7F', '#7EB2DC', '#92B77A', '#DA9AB6', '#CAA869', '#BBA1E0', '#B0A498'],
   };
   for (const key of ['light', 'dark']) {
     const s = palettes[key].syntax;

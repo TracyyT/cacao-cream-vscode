@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-21
+
+### Changed
+
+- Dark: softer, less glaring text. The editor, side bar and terminal text is dimmer and warmer (editor `#F4ECE5` → `#D6CDC4`). Syntax colors keep their hues but are less saturated and less bright. Everything still meets WCAG AAA (7:1) on the editor background.
+
 ## [0.1.1] - 2026-12-21
 
 ### Changed

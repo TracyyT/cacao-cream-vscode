@@ -80,23 +80,23 @@ Tuned and tested with fixtures for TypeScript, JavaScript, JSX/TSX, Python, C, C
 | Side bar background | `#594036` | `#35241F` |
 | Outer workbench surfaces | `#E5DAD2` | `#251C19` |
 | Primary accent | `#684131` | `#E5B49C` |
-| Side bar foreground | `#F6E9DD` | `#F6E9DD` |
-| Editor foreground | `#211A17` | `#F4ECE5` |
+| Side bar foreground | `#F6E9DD` | `#E3D7CC` |
+| Editor foreground | `#211A17` | `#D6CDC4` |
 
 ### Syntax
 
 | Token | Light | Dark |
 | --- | --- | --- |
-| Variables and plain text | `#211A17` | `#F4ECE5` |
-| Keywords | `#82301C` | `#FFA780` |
-| Functions | `#164D85` | `#8DC9FA` |
-| Strings | `#285D24` | `#B3DD98` |
-| Properties | `#85204D` | `#F2A4C6` |
-| Numbers and constants | `#85500C` | `#F5C875` |
-| Types and classes | `#603582` | `#CDB0F5` |
-| Comments | `#62594F` | `#B2A59B` |
+| Variables and plain text | `#211A17` | `#D6CDC4` |
+| Keywords | `#82301C` | `#E19D7F` |
+| Functions | `#164D85` | `#7EB2DC` |
+| Strings | `#285D24` | `#92B77A` |
+| Properties | `#85204D` | `#DA9AB6` |
+| Numbers and constants | `#85500C` | `#CAA869` |
+| Types and classes | `#603582` | `#BBA1E0` |
+| Comments | `#62594F` | `#B0A498` |
 
-Operators use the cacao accent. Regular expressions and decorators use a deep teal (`#0D6464` / `#7DD3C8`).
+Operators use the cacao accent. Regular expressions and decorators use a deep teal (`#0D6464` / `#7BB8B0`).
 
 ## Accessibility
 
